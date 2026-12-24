@@ -1,0 +1,18 @@
+# Build output
+*.exe
+*.o
+*.out
+program
+
+# Logs
+*.log
+
+# Editor files
+.vscode/
+.vs/
+
+# SplashKit library files (installed separately)
+include/
+
+# Your saved tasks
+tasks.txt
