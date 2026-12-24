@@ -1,4 +1,4 @@
-// TaskKeeper - SIT102 HD Project
+// To-Do List
 // A to-do list that saves to and loads from tasks.txt (File I/O)
 
 #include "splashkit.h"
@@ -195,7 +195,7 @@ int main()
 {
     vector<task_data> tasks;
 
-    write_line("=== TaskKeeper ===");
+    write_line("=== To-Do List ===");
     load_tasks(tasks);
 
     int choice;
